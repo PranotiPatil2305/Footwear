@@ -1,0 +1,142 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+
+.container {
+    display: flex;
+    justify-content: flex-end; /* Align content to the right */
+    align-items: center;
+    padding: 150px;
+    background-color: #00bcd4;
+    background-image: url('images/about_us.jpg'); /* Add this line */
+    background-size: cover; /* Adjust as needed */
+    background-position: center; /* Adjust as needed */
+}
+
+.about-us {
+    max-width: 600px;
+    color: white;
+    background: rgba(0, 0, 0, 0.5); /* Optional: add semi-transparent background to improve text readability */
+    padding: 20px; /* Optional: add padding for better presentation */
+}
+
+.about-us h1 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.about-us p {
+    font-size: 1em;
+    line-height: 1.5;
+}
+
+
+
+.banner {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: #ff9800;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 0 20px;
+}
+
+.logo img {
+    width: 120px;
+    height: auto;
+}
+
+.navbar {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    gap: 1rem;
+}
+
+.navbar li {
+    margin: 0 15px;
+    position: relative;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 14px 20px;
+}
+
+.navbar a:hover {
+    background-color: #555;
+    border-radius: 5px;
+}
+
+/* Auth Buttons */
+.nav-buttons {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  
+  .nav-buttons .logout a,
+  .nav-buttons .login a {
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background 0.3s ease-in-out;
+  }
+  
+  .nav-buttons .logout a {
+    background-color: red;
+  }
+  
+  .nav-buttons .logout a:hover {
+    background-color: darkred;
+  }
+  
+  .nav-buttons .login a {
+    background-color: green;
+  }
+  
+  .nav-buttons .login a:hover {
+    background-color: darkgreen;
+  }
+  
+  .nav-buttons .login i {
+    font-size: 18px;
+  }
+ 
+  
+.main {
+    position: relative;
+    height: 80vh;
+}
+
+
+
+footer {
+    text-align: center;
+    padding: 1em;
+    background-color: #f1f1f1;
+}
+
